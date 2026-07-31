@@ -1,16 +1,17 @@
 <div align="center">
 
-# 🖨️ RIT PrintBot
-### Smart Print Management & Autonomous Print Workflow System
+# 🖥️ RIT PrintBot Admin Desktop
 
-<img src="https://img.shields.io/badge/Flutter-3.x-blue?logo=flutter" />
-<img src="https://img.shields.io/badge/SpringBoot-3.x-success?logo=springboot" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
+### Intelligent Print Management Dashboard for Campus & Business Print Shops
+
+<img src="https://img.shields.io/badge/Flutter-Windows-blue?logo=flutter" />
+<img src="https://img.shields.io/badge/SpringBoot-Backend-success?logo=springboot" />
 <img src="https://img.shields.io/badge/MySQL-Database-blue?logo=mysql" />
-<img src="https://img.shields.io/badge/Cloudflare-R2-orange?logo=cloudflare" />
-<img src="https://img.shields.io/badge/License-MIT-green" />
+<img src="https://img.shields.io/badge/Firebase-Cloud-orange?logo=firebase" />
+<img src="https://img.shields.io/badge/Cloudflare-R2-F97316?logo=cloudflare" />
+<img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows" />
 
-### 🚀 A Complete Digital Printing Solution for Educational Institutions & Small Businesses
+### 🚀 Smart Desktop Dashboard for Managing Print Operations Efficiently
 
 </div>
 
@@ -18,149 +19,133 @@
 
 # 📖 Overview
 
-**RIT PrintBot** is a smart print management platform that transforms the traditional printing process into a seamless digital experience. Instead of standing in long queues or waiting for manual processing, users can upload documents, configure print settings, complete secure online payments, and receive real-time updates—all from their mobile device.
+**RIT PrintBot Admin Desktop** is a Windows-based application developed to help print shop operators efficiently manage print orders, monitor job status, configure pricing, and communicate with users in real time.
 
-The system also includes an **Admin Desktop Application** that efficiently manages print requests, monitors orders, updates print status, and communicates with users through instant notifications.
+The desktop application acts as the operational center of the printing ecosystem by providing a centralized interface to receive orders, organize the print queue, access documents securely, update job status, and improve the overall workflow.
 
 ---
 
 # ❗ Problem Statement
 
-Traditional print shops and campus printing services face several challenges:
+Traditional print shops still depend on manual processes, which create several operational challenges:
 
-- ⏳ Long waiting queues during peak hours
-- 📄 Manual order handling leading to delays
-- ❌ Lack of real-time order tracking
-- 💸 Manual payment collection
-- 🔐 No secure print collection process
-- 📢 Poor communication between users and operators
-- 📂 Risk of document mismanagement
+- 📄 Managing large numbers of print requests manually
+- ⏳ Delays caused by unorganized print queues
+- 📢 Difficulty informing users about order status
+- 🔍 No centralized order tracking
+- 💰 Manual pricing updates
+- 📂 Difficulty accessing uploaded documents
+- ❌ Higher chances of printing mistakes
+- 📈 Inefficient workflow during peak hours
 
-These problems reduce productivity and create an inefficient printing experience for both users and print shop administrators.
+These issues reduce productivity and increase the workload for print shop operators.
 
 ---
 
 # 💡 Solution
 
-RIT PrintBot digitizes the complete printing workflow by providing:
+RIT PrintBot Admin Desktop provides a centralized dashboard that enables administrators to manage the complete print workflow efficiently.
 
-- 📱 Mobile-based document upload
-- ⚙️ Custom print configuration
-- 💳 Secure online payment
-- ☁️ Cloud document storage
-- 🖥️ Admin desktop management
-- 🔔 Real-time notifications
-- 🔑 OTP-based secure print collection
-- 📊 Smart order tracking
+The application allows operators to:
 
-The platform minimizes manual work, improves operational efficiency, and provides a faster and more transparent printing experience.
+- View incoming print requests
+- Open and verify uploaded PDF files
+- Monitor print queue
+- Update order status
+- Send real-time notifications
+- Configure pricing dynamically
+- Maintain print history
+- Manage documents securely
 
----
-
-# 🔄 Workflow
-
-```text
-User Login
-      │
-      ▼
-Upload PDF Document
-      │
-      ▼
-Select Print Configuration
-(B/W • Color • Copies • Binding • Pages)
-      │
-      ▼
-Automatic Price Calculation
-      │
-      ▼
-Online Payment
-      │
-      ▼
-Document Stored Securely (Cloudflare R2)
-      │
-      ▼
-Admin Desktop Receives Order
-      │
-      ▼
-Admin Processes Print Request
-      │
-      ▼
-Print Status Updated
-      │
-      ▼
-Real-Time Notification Sent
-      │
-      ▼
-OTP Generated
-      │
-      ▼
-User Collects Printed Document
-```
+This significantly reduces manual effort while improving speed, transparency, and operational efficiency.
 
 ---
 
-# ✨ Key Features
+# 🖥️ Core Features
 
-## 👤 User Mobile Application
+### 📥 Order Management
 
-- Secure User Authentication
-- PDF Upload
-- Print Configuration
-- Automatic Price Calculation
-- Online Payment Integration
-- Live Order Status
-- Push Notifications
-- Order History
-- OTP-Based Print Collection
+- View all incoming print requests
+- Search and filter orders
+- View complete order details
+- Organize print queue
 
 ---
 
-## 🖥️ Admin Desktop Application
+### 📄 PDF Management
 
-- Order Dashboard
+- Secure PDF Preview
+- Download Documents
+- Open Documents Before Printing
+- Cloud-based File Access
+
+---
+
+### 🔔 Notification System
+
+- Send Real-Time Notifications
+- Notify Users When Printing Starts
+- Notify Users After Print Completion
+
+---
+
+### 📊 Dashboard
+
 - Live Print Queue
-- Print Status Management
-- Order History
-- Notification Management
-- Pricing Configuration
-- Secure Document Access
-- Print Job Monitoring
+- Total Orders
+- Pending Orders
+- Completed Orders
+- Print History
+
+---
+
+### ⚙️ Dynamic Settings
+
+- Update Black & White Print Price
+- Update Color Print Price
+- Configure Binding Charges
+- Manage Printing Cost Settings
+
+---
+
+### 🔐 Secure Document Access
+
+- Cloudflare R2 Integration
+- Protected Document Storage
+- Controlled Document Access
 
 ---
 
 # 🛠️ Technology Stack
 
-## 📱 Frontend
+## Desktop Application
 
-- Flutter
+- Flutter (Windows)
 - Dart
 
-## ⚙️ Backend
+## Backend
 
 - Spring Boot
 - REST APIs
 
-## 🗄️ Database
+## Database
 
 - MySQL
 
-## ☁️ Cloud Services
-
-- Cloudflare R2 (Secure PDF Storage)
-
-## 🔥 Firebase Services
+## Firebase
 
 - Firebase Authentication
 - Cloud Firestore
 - Firebase Cloud Messaging (FCM)
 
-## 💳 Payment Gateway
+## Cloud Storage
 
-- Razorpay
+- Cloudflare R2
 
-## 🧰 Development Tools
+## Development Tools
 
 - Android Studio
+- Visual Studio
 - IntelliJ IDEA
 - Git
 - GitHub
@@ -171,119 +156,109 @@ User Collects Printed Document
 # 🏗️ System Architecture
 
 ```text
-                 User Mobile App
-                        │
-                        ▼
-                Flutter Application
-                        │
-         ┌──────────────┼──────────────┐
-         ▼                              ▼
- Firebase Authentication          Spring Boot API
-         │                              │
-         ▼                              ▼
- Cloud Firestore                 MySQL Database
-         │                              │
-         └──────────────┬──────────────┘
-                        ▼
-               Cloudflare R2 Storage
-                        │
-                        ▼
-             Admin Desktop Application
-                        │
-                        ▼
-            Print Processing & Notification
+                    Mobile Application
+                           │
+                           ▼
+                  Spring Boot REST API
+                           │
+          ┌────────────────┼────────────────┐
+          ▼                                 ▼
+      MySQL Database                 Cloudflare R2
+          │                                 │
+          └────────────────┬────────────────┘
+                           ▼
+             Firebase Authentication & FCM
+                           │
+                           ▼
+              RIT PrintBot Admin Desktop
+                           │
+                           ▼
+      Order Verification • Queue Management
+      PDF Preview • Notifications • Pricing
 ```
 
 ---
 
-# 🎯 Benefits
+# ⚡ Key Responsibilities
 
-- Reduces waiting time
-- Eliminates manual paperwork
-- Secure digital document management
+The desktop application is responsible for:
+
+- Receiving print requests
+- Organizing the print queue
+- Managing order lifecycle
+- Accessing uploaded PDFs
+- Updating print status
+- Sending push notifications
+- Maintaining order history
+- Configuring pricing
+- Improving operational efficiency
+
+---
+
+# 📈 Benefits
+
 - Faster order processing
+- Organized print queue
+- Reduced manual work
+- Secure document management
 - Real-time communication
-- Better user experience
-- Efficient print shop management
-- Scalable for institutions and businesses
+- Easy pricing management
+- Better productivity
+- Improved customer service
 
 ---
 
-# 📸 Project Modules
+# 📂 Project Structure
 
-### 📱 Mobile Application
-
-- Login & Registration
-- Upload Documents
-- Print Configuration
-- Payment
-- Notifications
-- Order History
-
-### 🖥️ Admin Application
-
-- Dashboard
-- Order Management
-- Print Queue
-- Settings
-- Notification Control
-- History
-
----
-
-# 🔒 Security
-
-- Firebase Authentication
-- Secure Cloud Storage
-- Protected REST APIs
-- OTP-Based Verification
-- Cloud Database Management
+```text
+RIT-PrintBot-Admin/
+│
+├── lib/
+│   ├── pages/
+│   ├── widgets/
+│   ├── services/
+│   ├── models/
+│   └── main.dart
+│
+├── assets/
+├── windows/
+├── screenshots/
+├── pubspec.yaml
+└── README.md
+```
 
 ---
 
 # 🚀 Future Enhancements
 
 - AI-based Print Queue Optimization
-- Multi-Branch Print Management
-- QR Code Print Release
+- Automatic Job Prioritization
 - Printer Health Monitoring
-- Smart Print Scheduling
-- Analytics Dashboard
-- Voice Assistant Support
+- Multi-Printer Support
+- QR-Based Print Release
+- Advanced Analytics Dashboard
+- Multi-Branch Management
+- Predictive Maintenance Alerts
 
 ---
 
-# 📂 Repository Structure
+# 📊 Highlights
 
-```text
-RIT-PrintBot/
-│
-├── Mobile Application/
-├── Admin Desktop Application/
-├── Backend/
-├── Database/
-├── Documentation/
-├── Screenshots/
-└── README.md
-```
+✅ Windows Desktop Application
 
----
+✅ Live Order Dashboard
 
-# 📈 Project Highlights
-
-✅ Digital Print Management
-
-✅ Secure Online Payments
-
-✅ Cloud PDF Storage
-
-✅ OTP-Based Print Collection
+✅ Cloud PDF Management
 
 ✅ Real-Time Notifications
 
-✅ Desktop Admin Dashboard
+✅ Dynamic Pricing Management
 
-✅ Cross-Platform Mobile Application
+✅ Secure Document Access
+
+✅ Print Queue Management
+
+✅ Firebase Integration
 
 ---
 
@@ -291,7 +266,7 @@ RIT-PrintBot/
 
 Contributions, suggestions, and improvements are welcome.
 
-Feel free to fork the repository and submit a pull request.
+Fork this repository and create a pull request.
 
 ---
 
@@ -309,6 +284,8 @@ This project is developed for educational and research purposes.
 
 
 
-⭐ If you found this project helpful, consider giving it a **Star** on GitHub!
+**RIT PrintBot Admin Desktop**
+
+⭐ **If you like this project, don't forget to Star this repository!**
 
 </div>
